@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-23T10:46:35.520449+00:00",
+  "generated_at": "2026-11-30T11:35:23.407049+00:00",
   "person": "Triyan Agung Laksono",
   "policy": {
     "auto_publish": false,
@@ -21,8 +21,8 @@
     "machine_verified": 3,
     "manual_verified": 2,
     "needs_review": 0,
-    "discovered_needs_review": 3,
-    "suppressed_rejections": 14
+    "discovered_needs_review": 4,
+    "suppressed_rejections": 13
   },
   "publication_verification": [
     {
@@ -296,6 +296,42 @@
         "source": "crossref"
       },
       "reason": "Discovery/name similarity is not proof of authorship. Confirm against publisher, DOI metadata, affiliation, ORCID/author profile, or manual evidence before publishing."
+    },
+    {
+      "doi": "10.37742/jo.v3i2.72",
+      "title": "Ketersediaan Infrastruktur Olahraga dan Dukungan Pimpinan terhadap Frekuensi Partisipasi Olahraga",
+      "year": 2017,
+      "venue": "Jurnal Olahraga",
+      "authors": [
+        "Sandi Dwi Triono",
+        "Agung Laksono"
+      ],
+      "publisher": "STKIP Pasundan",
+      "source": "crossref-name-discovery",
+      "verification": "needs_review",
+      "identity_name_match": false,
+      "discovery_name_signal": true,
+      "matched_author": "Agung Laksono",
+      "author_similarity": 0.7879,
+      "identity_evidence": {
+        "exact_registered_name": false,
+        "author_name": null,
+        "orcid": null,
+        "affiliations": [],
+        "source": "crossref",
+        "evidence_status": "not_established"
+      },
+      "bibliographic_evidence": {
+        "publisher": "STKIP Pasundan",
+        "venue": "Jurnal Olahraga",
+        "work_type": "journal-article",
+        "resource_url": "http://jurnalolahraga.stkippasundan.ac.id/index.php/jurnalolahraga/article/view/72",
+        "metadata_links": [
+          "http://jurnalolahraga.stkippasundan.ac.id/index.php/jurnalolahraga/article/download/72/30"
+        ],
+        "source": "crossref"
+      },
+      "reason": "Discovery/name similarity is not proof of authorship. Confirm against publisher, DOI metadata, affiliation, ORCID/author profile, or manual evidence before publishing."
     }
   ],
   "suppressed_candidates": [
@@ -356,13 +392,6 @@
       "decided_by": "Triyan31"
     },
     {
-      "doi": "10.36546/jm.v9i4.499",
-      "title": "PENGARUH  PERSEPSI  HARGA DAN CITRA MEREK TERHADAP KEPUASAN PELANGGAN PENGGUNA  JASA TRANSPORTASI  OJEK ONLINE (STUDI KASUS PELANGGAN GRAB DI KOTA PALEMBANG)",
-      "decision": "reject",
-      "decided_at": "2026-09-16T08:08:49.386718+00:00",
-      "decided_by": "Triyan31"
-    },
-    {
       "doi": "10.24815/jpsi.v10i3.24100",
       "title": "Development of Science Digital Scrapbook as Authentic Assessment to Measure Learning Outcome of Junior High School Students",
       "decision": "reject",
@@ -370,17 +399,17 @@
       "decided_by": "Triyan31"
     },
     {
+      "doi": "10.36546/jm.v9i4.499",
+      "title": "PENGARUH  PERSEPSI  HARGA DAN CITRA MEREK TERHADAP KEPUASAN PELANGGAN PENGGUNA  JASA TRANSPORTASI  OJEK ONLINE (STUDI KASUS PELANGGAN GRAB DI KOTA PALEMBANG)",
+      "decision": "reject",
+      "decided_at": "2026-09-16T08:08:49.386718+00:00",
+      "decided_by": "Triyan31"
+    },
+    {
       "doi": "10.35316/icorhestech.v1i1.5697",
       "title": "Development of an Information System for Reporting Road Damage in Bandar Lampung City",
       "decision": "reject",
       "decided_at": "2026-09-16T08:20:52.550332+00:00",
-      "decided_by": "Triyan31"
-    },
-    {
-      "doi": "10.59324/ejaset.2024.2(2).03",
-      "title": "Pulp and Paper Properties of Jenitri Wood (Elaeocarpus ganitrus)",
-      "decision": "reject",
-      "decided_at": "2026-09-16T08:22:15.144401+00:00",
       "decided_by": "Triyan31"
     },
     {
