@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-30T11:35:23.407049+00:00",
+  "generated_at": "2026-12-07T11:33:37.504385+00:00",
   "person": "Triyan Agung Laksono",
   "policy": {
     "auto_publish": false,
@@ -413,17 +413,17 @@
       "decided_by": "Triyan31"
     },
     {
+      "doi": "10.1016/j.cegh.2025.102201",
+      "title": "Regional disparities of TB-HIV coinfection among national health insurance members in Indonesia",
+      "decision": "reject",
+      "decided_at": "2026-09-16T08:20:12.679793+00:00",
+      "decided_by": "Triyan31"
+    },
+    {
       "doi": "10.31227/osf.io/qh94p",
       "title": "Determinan Balita Stunting di Jawa Timur: Analisis Data Pemantauan Status Gizi 2017",
       "decision": "reject",
       "decided_at": "2026-09-16T08:01:59.552927+00:00",
-      "decided_by": "Triyan31"
-    },
-    {
-      "doi": "10.46369/logistik.v12i2.2814",
-      "title": "Meminimalkan Biaya Pengadaan Persediaan Pipa PVC SII 2” Dengan Membandingkan Metode EOQ, HSM, dan LUC",
-      "decision": "reject",
-      "decided_at": "2026-09-16T08:13:33.926493+00:00",
       "decided_by": "Triyan31"
     }
   ]
